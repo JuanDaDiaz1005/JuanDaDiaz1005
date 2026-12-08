@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Juan David Díaz Castaño. Ingeniero de Sistemas y Computación y desarrollador fullstack.">
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16213a"/>
+      <stop offset="0.55" stop-color="#2b3a55"/>
+      <stop offset="1" stop-color="#3f5f8f"/>
+    </linearGradient>
+    <pattern id="puntos" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#ffffff" fill-opacity="0.08"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="280" rx="18" fill="url(#fondo)"/>
+  <rect width="1200" height="280" rx="18" fill="url(#puntos)"/>
+
+  <!-- Grafo de nodos: un guiño a los flujos de agentes -->
+  <g stroke="#8fb3ff" stroke-opacity="0.4" stroke-width="2" fill="none">
+    <path d="M900 72 L990 128 L1100 84"/>
+    <path d="M990 128 L1020 212 L1128 196"/>
+    <path d="M990 128 L904 196"/>
+    <path d="M1100 84 L1128 196"/>
+  </g>
+  <g fill="#8fb3ff">
+    <circle cx="900" cy="72" r="7" fill-opacity="0.65"/>
+    <circle cx="1100" cy="84" r="8" fill-opacity="0.75"/>
+    <circle cx="904" cy="196" r="6" fill-opacity="0.6"/>
+    <circle cx="1020" cy="212" r="8" fill-opacity="0.75"/>
+    <circle cx="1128" cy="196" r="6" fill-opacity="0.6"/>
+    <circle cx="990" cy="128" r="13" fill="#ffffff" fill-opacity="0.95"/>
+  </g>
+
+  <text x="64" y="120" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#ffffff">Juan David Díaz Castaño</text>
+  <text x="64" y="166" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#c9d7f2">Ingeniero de Sistemas y Computación · Desarrollador Fullstack</text>
+  <text x="64" y="214" font-family="Consolas, 'Courier New', monospace" font-size="19" fill="#8fb3ff">Python · FastAPI · Next.js · PostgreSQL · Docker · IA agéntica</text>
+</svg>
